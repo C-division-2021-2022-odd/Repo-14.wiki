@@ -1,7 +1,7 @@
 # PROBLEM DEFINITION
 
 ###  Problem 1.1
-* Design a automatic seed sowing machine of size 1.5ft x 1.5ft x 1.5ft and must be less than 2.5 kg. It should be remote controlled. It should be battery operated and battery backup should last for 1.5hrs. It should have a storage container which should be able to contain 100-120gms of seeds.
+* Design a automatic seed sowing machine of size 1.5ft x 1.5ft x 1.5ft and must be less than 2.5 kg. It should be remote controlled. It should be battery operated and battery backup should last for 1.5hrs. It should have a storage container which should be able to contain 100-120gms of seeds. It should be able to detect obstacles present before sowing.
 ### Problem 1.2
 * It should be able to dig and moist the soil before sowing. It should water and cover the soil after sowing the seed. It should also alert the user after the seed storage container becomes empty. It should be able to sow the seed 10-12cm in the soil and distance between each sowed seed should be   10-15cm. It should be easy to carry and it should be economical.
 
