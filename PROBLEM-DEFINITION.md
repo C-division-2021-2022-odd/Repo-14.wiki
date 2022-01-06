@@ -22,3 +22,4 @@
 |13   |How much area should it be able to cover in one single charge?|5ft x 5ft|Yes|    |   |
 |14   |Should it alert if seed storage container goes empty?|Yes|Yes|   |   |
 |15   |What should be the weight?|Less than 2.5kg|     |     |Yes|
+|16   |Should it be able to detect obstacles|Yes|      |Yes |     |
