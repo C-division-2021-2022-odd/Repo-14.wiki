@@ -1,5 +1,0 @@
-# Seed Sowing Bot
-|Sl.No|Project/Idea|Functions/Working|Components|Mechanisms/Principle|Link/Site|Team number Name-Roll no|
-|-----|------------|-----------------|----------|--------------------|---------|------------|
-|1|Automatic seed sowing and weed cutting machine|It is operated by mobile it can move forward and backward.It can sow seeds and cut weeds automatically.|Arduino, DC motors, IR sensor, Bluetooth Chip, Driver, Servo motor, 12v Battery, BreadBoard|The proposed robot uses 4 motors for running it in desired directions.It is compeletely automated and smartly designed mechanical robotic system|https://www.instructables.com/ https://www.irjet.net/|team-14 Harsh.Dhongadi 01fe21bcv061 310|
-|2|Automatic Seed Sowing Using Arudino|It drills the seed at proper seeding rate and depth.It saves a lot of tedious manual work and speeds production work.It can be used for small scale farming|Arduino, ultrasonic sensor, GSM Module, 6L298N Driver, DC motor|It works on simple mechanism a battery operated DC motor.As the seed rotates, the seed drops in seed pipe|https://www.researchgate.net/search https://learnmech.com/|Team-14 Harsh.Dhongadi 01fe21bcv061 310|
